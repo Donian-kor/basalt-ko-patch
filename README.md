@@ -1,5 +1,7 @@
 # Basalt 한국어 패치 (Basalt Korean Patch)
 
+원본 프로젝트: **[Basalt](https://github.com/jesdga95/basalt)** (MIT) · 공식 사이트: <https://basalt.jgulfo.com>
+
 내 컴퓨터에서 돌아가는 AI 서버 **Basalt**의 웹 화면과 로그를 **한국어**로 바꿔주는 패치입니다.
 
 - 웹 UI(버튼·표 제목·차트 설명·요청 기록 페이지) → 한국어
@@ -115,7 +117,7 @@ Python이 설치돼 있지 않거나 PATH에 없는 경우입니다. [python.org
 이 패치는 Basalt의 프로그램을 고치지 않습니다. 화면에 글자를 **찍어주기 직전에** 사전으로 바꿔치기합니다.
 
 ```
-Basalt 원본(영어) ──▶ [한국어 사전으로 치환] ──▶ 여러님 화면(한국어)
+Basalt 원본(영어) ──▶ [한국어 사전으로 치환] ──▶ 사용자 화면(한국어)
 ```
 
 - 사전 파일: `ko_dict.json` (웹 UI 278항목), `ko_log_dict.json` (로그 67쌍)
