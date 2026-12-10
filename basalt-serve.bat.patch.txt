@@ -1,0 +1,28 @@
+[선택] Basalt 서버 실행 파일에 한국어 패치를 자동 적용하게 만들기
+================================================================
+
+이 패치 저장소의 serve_ko.bat 을 쓰면 이미 "패치 적용 + 서버 실행"이 함께 동작합니다.
+아래 내용은 이미 Basalt 쪽 basalt-serve.bat 를 직접 고쳐 둔 경우의 예시입니다.
+(둘 중 하나만 쓰면 됩니다. 두 개를 동시에 써도 중복 적용은 안전하게 건너뜁니다.)
+
+대상 파일: C:\basalt\basalt-serve.bat
+
+---- 원문 마지막 부분 -------------------------------------------
+bin\basalt.exe serve --config basalt_config.json
+pause
+
+---- 이렇게 고치면 됩니다 ----------------------------------------
+echo [1/2] Applying the Korean web UI patch...
+python -X utf8 "C:\Users\donian\Desktop\Donian_SourceCode\basalt-ko-patch\apply.py" apply >nul
+if errorlevel 1 (
+    echo       Korean patch FAILED - the web UI stays English. The engine still starts.
+) else (
+    echo       Korean patch OK. Press Ctrl+F5 in the browser after opening the web UI.
+)
+
+echo [2/2] Starting Basalt...
+bin\basalt.exe serve --config basalt_config.json
+pause
+----------------------------------------------------------------
+
+주의: 마지막 줄의 경로는 이 저장소를 실제로 내려받은 폴더로 바꿔야 합니다.

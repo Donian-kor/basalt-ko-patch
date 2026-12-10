@@ -1,0 +1,7 @@
+# .bat 는 Windows 에서 CRLF 로 체크아웃되게
+*.bat text eol=crlf
+# 그 외 텍스트는 LF
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.md text eol=lf

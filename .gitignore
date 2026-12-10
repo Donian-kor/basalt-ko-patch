@@ -1,0 +1,7 @@
+# 이 저장소에 올리지 않는 것들
+__pycache__/
+*.pyc
+state.json
+strings_raw.txt
+backup/
+README.md.bak
